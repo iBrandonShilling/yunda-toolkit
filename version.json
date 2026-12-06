@@ -1,0 +1,12 @@
+{
+  "version": "1.4.0",
+  "baseUrl": "https://raw.githubusercontent.com/iBrandonShilling/yunda-toolkit/main/",
+  "files": [
+    "dist/assets/index-KAm9RWFK.js",
+    "dist/assets/index-D85SUjIQ.css",
+    "dist/index.html",
+    "main.js",
+    "preload.js",
+    "version.json"
+  ]
+}
